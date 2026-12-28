@@ -1,0 +1,24 @@
+{
+  "name": "tidewater",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 3000",
+    "build": "vite build",
+    "preview": "vite preview",
+    "electron": "electron electron/main.cjs",
+    "test": "node test/game-logic.mjs && node test/engine-smoke.mjs && node test/engine-loop.mjs && node test/renderer-collection.mjs && node test/first-run-mission.mjs && node test/side-quests.mjs && node test/trading.mjs"
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "vite": "^8.3.0",
+    "webgpu": "^0.6.1"
+  },
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@trystero-p2p/mqtt": "^0.26.0",
+    "@trystero-p2p/torrent": "^0.26.0",
+    "trystero": "^0.26.0"
+  }
+}
